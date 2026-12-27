@@ -22,7 +22,7 @@ curl -fsSL https://raw.githubusercontent.com/itsaygea/aygeaNights/main/install.s
 
 The installer auto-detects your OS (macOS, Ubuntu/Debian, Arch/CachyOS/Manjaro) and shell (zsh or bash), installs dependencies, and configures tmux, Starship, fonts, and the system fetch. It asks about sudo on Linux; defaults to user-level installs otherwise.
 
-Flags: `--sudo` · `--motd` · `--skip-fonts` · `--skip-tmux` · `--skip-starship` · `--skip-fetch` · `--uninstall`
+Flags: `--sudo` · `--motd` · `--no-lastlog` · `--uninstall` · `-h, --help`
 
 For the full step-by-step manual process, see [TERMINAL-SETUP.md](TERMINAL-SETUP.md). Run `./install.sh --help` for all options.
 
