@@ -43,6 +43,18 @@ Or set it permanently: `export AYNIGHT_ART=face` in your shell rc. The raw art l
 
 Optional **Login MOTD** step (`--motd`, Linux + sudo) runs `aynight` at every SSH/console login. It asks Yes/No before writing, backs up `/etc/motd`, and `--uninstall` restores it.
 
+## Standalone `aygeafetch`
+
+The `fetch/` directory includes a separate system-info renderer for macOS, Arch, and Ubuntu/Debian. Run the matching script directly:
+
+```bash
+zsh fetch/aygeafetch.zsh
+bash fetch/aygeafetch-arch.sh
+bash fetch/aygeafetch-ubuntu.sh
+```
+
+Each script's header has the install steps for running it at shell startup. These scripts are separate from the `aynight` fetch included in the installer.
+
 ## What's included
 
 | File | What it does |
